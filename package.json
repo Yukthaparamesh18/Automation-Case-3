@@ -1,0 +1,29 @@
+{
+  "name": "learning-instance-api",
+  "version": "1.0.0",
+  "description": "Playwright API testing framework for Learning Instance",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "lint": "npx tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "api-testing",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.43.1",
+    "ajv": "^8.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.25",
+    "dotenv": "^17.2.3",
+    "typescript": "^5.9.3"
+  }
+}
